@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import {
   Bell, CalendarDays, Check, ChevronDown, Chrome, Cloud, FileText, Folder,
   Grid2X2, Globe2, LockKeyhole, Maximize2, Minus, Monitor, Search, Settings,
